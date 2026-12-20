@@ -7,7 +7,7 @@ live in [`media-util`](../../media-util/README.md)
 Lecture binaries, `media.yaml`, and captions live in
 `~/Desktop/teach/ca4e-media` (`MEDIA_ROOT` / `MEDIA_YAML` / `WHISPER_ROOT` /
 `CAPTIONS_ROOT` in `media.env`). Layout for that tree is in its `README.md`.
-Retired masters go in `~/Desktop/teach/ca4e-media-archive`.
+Retired masters go in `~/Desktop/teach/media-archive/ca4e`.
 
 ## Files here
 
