@@ -4,6 +4,11 @@ Course-specific YouTube metadata for CA4E. Shared tooling and the full workflow
 live in [`media-util`](../../media-util/README.md)
 (`/Users/csev/htdocs/media-util`).
 
+Lecture binaries, `media.yaml`, and captions live in
+`~/Desktop/teach/ca4e-media` (`MEDIA_ROOT` / `MEDIA_YAML` / `WHISPER_ROOT` /
+`CAPTIONS_ROOT` in `media.env`). Layout for that tree is in its `README.md`.
+Retired masters go in `~/Desktop/teach/ca4e-media-archive`.
+
 ## Files here
 
 - `youtube-playlist.jsonl` — playlist dump used when building `media.yaml`
@@ -31,26 +36,27 @@ dump-youtube-playlist.sh
 # 2. Align lessons.json <-> MEDIA_ROOT
 compare-lessons-root.py
 
-# 3. Remove orphan whisper artifacts
-compare-whisper-root.py --remove
+# 3. Refresh disk metadata in media.yaml
+update-media-meta-from-fs.py
+# update-media-meta-from-fs.py --apply
 
-# 4. Transcribe missing media (all of MEDIA_ROOT, or only lessons.json)
-whisper-media.sh
-# whisper-lessons
+# 4. Sync titles into lessons.json
+update-lessons-from-media-yaml.py --dry-run
+# update-lessons-from-media-yaml.py
 
-# 5. Generate titles/tags/descriptions (Ollama must be running)
-whisper-desc
-
-# 6. Build media.yaml (AI titles: CA nn.mm <AI title> (duration))
-bootstrap-media-yaml.py
-
-# 7. Sync titles into lessons.json
-update-lessons-from-media-yaml.py
-
-# 8. Push titles / descriptions / tags to YouTube (optional; OAuth required)
+# 5. Push titles / descriptions / tags to YouTube (optional; OAuth required)
 test-youtube-oauth.py                # once, if needed
 update-youtube-from-media-yaml.py    # dry-run
 # update-youtube-from-media-yaml.py --apply
+```
+
+Captions and title drafts are made in the media folder:
+
+```bash
+source /Users/csev/Desktop/teach/ca4e-media/media.env
+cd /Users/csev/Desktop/teach/ca4e-media
+tv captions --apply
+tv describe --apply
 ```
 
 See the media-util [INSTALL.md](../../media-util/INSTALL.md) and
