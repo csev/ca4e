@@ -7,7 +7,7 @@ live in [`media-util`](../../media-util/README.md)
 Lecture binaries, `media.yaml`, and captions live in
 `~/Desktop/teach/ca4e-media` (`MEDIA_ROOT` / `MEDIA_YAML` / `WHISPER_ROOT` /
 `CAPTIONS_ROOT` in `media.env`). Layout for that tree is in its `README.md`.
-Retired masters go in `~/Desktop/teach/media-archive/ca4e`.
+Retired masters go in `~/Desktop/teach/media-archive/ca4e-archive`.
 
 ## Files here
 
@@ -33,16 +33,16 @@ cd /Users/csev/htdocs/ca4e
 # 1. Download existing YouTube playlist
 dump-youtube-playlist.sh
 
-# 2. Align lessons.json <-> MEDIA_ROOT
-compare-lessons-root.py
+# 2. Align lessons.json <-> media.yaml
+compare-lessons.py
 
-# 3. Refresh disk metadata in media.yaml
-update-media-meta-from-fs.py
-# update-media-meta-from-fs.py --apply
+# 3. Refresh disk metadata in media.yaml (collection media.env)
+# tv check
+# tv meta --apply
 
 # 4. Sync titles into lessons.json
-update-lessons-from-media-yaml.py --dry-run
-# update-lessons-from-media-yaml.py
+update-lessons-from-media-yaml.py
+# update-lessons-from-media-yaml.py --apply
 
 # 5. Push titles / descriptions / tags to YouTube (optional; OAuth required)
 test-youtube-oauth.py                # once, if needed
