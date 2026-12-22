@@ -135,7 +135,7 @@
                 },
                 {
                     "type": "video",
-                    "title": "Origins of Data, Computing: Lines, Curves, and Numbers - Part 1 (11:10)",
+                    "title": "Origins of Data, Computing: Lines, Curves, and Numbers - Part 1 (11:04)",
                     "reference": "CA4E-Lectures/01-Origins/01-01-Origins-StoneHenge.m4v",
                     "media": "01-Origins/01-01-Origins-StoneHenge.m4v",
                     "youtube": "TorNiFp_hyY",
@@ -143,7 +143,7 @@
                 },
                 {
                     "type": "video",
-                    "title": "Exploring Analog / Continuous Computing Devices - Part 2 (14:15)",
+                    "title": "Exploring Analog / Continuous Computing Devices - Part 2 (14:14)",
                     "reference": "CA4E-Lectures/01-Origins/01-02-Origins-SlideRule.m4v",
                     "media": "01-Origins/01-02-Origins-SlideRule.m4v",
                     "youtube": "BruoDcgZzPQ"
@@ -334,14 +334,14 @@
                 },
                 {
                     "type": "video",
-                    "title": "Solid State: From Tubes to Transistors - Part 2 (10:24)",
+                    "title": "Solid State: From Tubes to Transistors - Part 2 (10:23)",
                     "reference": "CA4E-Lectures/02-SolidState/02-02-SolidState-Transistors.m4v",
                     "media": "02-SolidState/02-02-SolidState-Transistor.m4v",
                     "youtube": "V1BzdYrDakI"
                 },
                 {
                     "type": "video",
-                    "title": "Solid State: From Transistors to Gates - Part 3 (17:31)",
+                    "title": "Solid State: From Transistors to Gates - Part 3 (17:28)",
                     "reference": "CA4E-Lectures/02-SolidState/02-03-SolidState-Gates.m4v",
                     "media": "02-SolidState/02-03-SolidState-Gates.m4v",
                     "youtube": "-qNm_MewmzM"
@@ -506,7 +506,7 @@
                 },
                 {
                     "type": "video",
-                    "title": "Solid State: VLSI Design Layout - Part 5 (10:46)",
+                    "title": "Solid State: VLSI Design Layout - Part 5 (10:44)",
                     "reference": "CA4E-Lectures/03-VLSI/03-05-SolidState-VLSI.m4v",
                     "media": "03-VLSI/03-05-SolidState-VLSI.m4v",
                     "youtube": "8pVwRnKecgc"
@@ -518,7 +518,7 @@
                 },
                 {
                     "type": "video",
-                    "title": "VLSI Not Gate Layout (8:30)",
+                    "title": "VLSI Not Gate Layout (8:29)",
                     "youtube": "qdpnzRvoGtk",
                     "fcp": "CA4E-Demos/03-VLSI/03-11-SolidState-VLSI-Not",
                     "media": "03-VLSI/03-11-SolidState-VLSI-Not.m4v"
@@ -690,7 +690,7 @@
                 },
                 {
                     "type": "video",
-                    "title": "Digital Logic: Storing Data with Gates - Part 3 (11:08)",
+                    "title": "Digital Logic: Storing Data with Gates - Part 3 (11:07)",
                     "reference": "CA4E-Lectures/04-DigitalLogic/04-03-Digital-Latch.m4v",
                     "media": "04-DigitalLogic/04-03-Digital-Latch.m4v",
                     "youtube": "a_EjfUA0Fpc"
@@ -702,7 +702,7 @@
                 },
                 {
                     "type": "video",
-                    "title": "Gates Layout Tool Walkthrough (5:46)",
+                    "title": "Gates Layout Tool Walkthrough (5:45)",
                     "youtube": "t3zuq1fu_mA",
                     "fcp": "CA4E-Demos/04-DigitalLogic/04-11-Digital-Gates-Tool",
                     "media": "04-DigitalLogic/04-11-Digital-Gates-Tool.m4v"
@@ -716,7 +716,7 @@
                 },
                 {
                     "type": "video",
-                    "title": "Half Adder Assignment Walkthrough (3:20)",
+                    "title": "Half Adder Assignment Walkthrough (3:19)",
                     "youtube": "1rFMW0ubwp8",
                     "fcp": "CA4E-Demos/04-DigitalLogic/04-13-Digital-Gates-Half",
                     "media": "04-DigitalLogic/04-13-Digital-Gates-Half.m4v"
@@ -843,7 +843,7 @@
             "items": [
                 {
                     "type": "video",
-                    "title": "Welcome to Clocked Circuits",
+                    "title": "Welcome to Clocked Circuits (1:11)",
                     "reference": "CA4E-Lectures/05-Clock/05-00-Hi",
                     "media": "05-Clock/05-00-Hi.m4v",
                     "youtube": "YOwm_Ux9zKQ"
@@ -884,7 +884,7 @@
                 },
                 {
                     "type": "video",
-                    "title": "Digital: CPU Architecture - Storing Code in Memory - Part 6 (4:18)",
+                    "title": "Digital: CPU Architecture - Storing Code in Memory - Part 6 (4:17)",
                     "reference": "CA4E-Lectures/05-Clock/05-06-Digital-Code.m4v",
                     "media": "05-Clock/05-06-Digital-Code.m4v",
                     "youtube": "fM0-1Hc8vKM"
@@ -903,7 +903,7 @@
                 },
                 {
                     "type": "video",
-                    "title": "Building a Tiny CPU: A Two-Instruction Computer Walkthrough (5:35)",
+                    "title": "Building a Tiny CPU: A Two-Instruction Computer Walkthrough (5:34)",
                     "youtube": "EnZtPJLPbho",
                     "reference": "CA4E-Demos/05-Clock/05-15-Digital-Gates-Instruction",
                     "media": "05-Clock/05-15-Digital-Gates-Instruction.m4v"
@@ -965,7 +965,7 @@
             "items": [
                 {
                     "type": "video",
-                    "title": "Welcome to CPU Design",
+                    "title": "Welcome to CPU Design (0:45)",
                     "reference": "CA4E-Lectures/06-CPU/06-00-Hi",
                     "media": "06-CPU/06-00-Hi.m4v",
                     "youtube": "3yawCNgikLQ"
@@ -992,7 +992,7 @@
                 },
                 {
                     "type": "video",
-                    "title": "Exploring Microprocessors: From Python to Machine Language & the 6502 CPU - Part 1 (5:38)",
+                    "title": "Exploring Microprocessors: From Python to Machine Language & the 6502 CPU - Part 1 (5:37)",
                     "reference": "CA4E-Lectures/06-CPU/06-01-CPU-Intro.m4v",
                     "media": "06-CPU/06-01-CPU-Intro.m4v",
                     "old-youtube": "IF0ZopcXRl8",
@@ -1014,7 +1014,7 @@
                 },
                 {
                     "type": "video",
-                    "title": "Exploring the 6502 Architecture in the CDC6504 Emulator - Part 4 (9:49)",
+                    "title": "Exploring the 6502 Architecture in the CDC6504 Emulator - Part 4 (9:48)",
                     "reference": "CA4E-Lectures/06-CPU/06-04-CPU-Arch.m4v",
                     "media": "06-CPU/06-04-CPU-Arch.m4v",
                     "youtube": "L2fzgapBoOg"
@@ -1061,7 +1061,7 @@
                 },
                 {
                     "type": "video",
-                    "title": "Understanding Conditional Branches in a CDC6504 (4:59)",
+                    "title": "Understanding Conditional Branches in a CDC6504 (4:58)",
                     "reference": "CA4E-Demos/06-CPU/06-14-CPU-6504-If-Test",
                     "media": "06-CPU/06-14-CPU-6504-If-Test.m4v",
                     "youtube": "WIBdo1Dh9cE"
@@ -1247,7 +1247,7 @@
                 },
                 {
                     "type": "video",
-                    "title": "From 6502 to ARM: The 50-Year Journey of CPU Evolution & Apple’s CPU Strategy- Part 8 (7:31)",
+                    "title": "From 6502 to ARM: The 50-Year Journey of CPU Evolution & Apple’s CPU Strategy- Part 8 (7:30)",
                     "reference": "CA4E-Lectures/07-Emulator/07-08-CPU-History.m4v",
                     "media": "07-Emulator/07-08-CPU-History.m4v",
                     "youtube": "bsUKo48cMrA"
@@ -1266,7 +1266,7 @@
                 },
                 {
                     "type": "video",
-                    "title": "Compiling C to WebAssembly (WASM) and Running It in the Browser (7:01)",
+                    "title": "Compiling C to WebAssembly (WASM) and Running It in the Browser (6:49)",
                     "reference": "CA4E-Demos/07-Emulator/07-12-WASM-Hello-C",
                     "media": "07-Emulator/07-12-WASM-Hello-C.m4v",
                     "youtube": "_ce9ty_4TfM"
