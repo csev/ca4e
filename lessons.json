@@ -56,7 +56,6 @@
             "assignments": [
                 "ca4e_01_hist_quiz",
                 "ca4e_01_sliderule",
-
                 "ca4e_02_solid_quiz",
                 "ca4e_02_truth_all",
                 "ca4e_02_cmos_not",
@@ -65,7 +64,6 @@
                 "ca4e_02_vlsi_not",
                 "ca4e_02_vlsi_nand",
                 "ca4e_02_vlsi_nor",
-
                 "ca4e_03_logic_quiz",
                 "ca4e_03_and",
                 "ca4e_03_nixie2",
@@ -73,7 +71,6 @@
                 "ca4e_03_nixie_add",
                 "ca4e_03_full_adder",
                 "ca4e_03_clock_quiz",
-
                 "ca4e_04_cpu_quiz",
                 "ca4e_04_nixie16",
                 "ca4e_04_cdc_42",
@@ -98,13 +95,13 @@
         }
     ],
     "launches": [
-                {
-                    "type": "lti",
-                    "title": "Class Leaderboard (Experimental)",
-                    "launch": "{apphome}/mod/board/",
-                    "result": false,
-                    "resource_link_id": "ca4e_01_leaderboard"
-                }
+        {
+            "type": "lti",
+            "title": "Class Leaderboard (Experimental)",
+            "launch": "{apphome}/mod/board/",
+            "result": false,
+            "resource_link_id": "ca4e_01_leaderboard"
+        }
     ],
     "modules": [
         {
@@ -138,7 +135,9 @@
                     "title": "Origins of Data, Computing: Lines, Curves, and Numbers - Part 1 (11:04)",
                     "reference": "CA4E-Lectures/01-Origins/01-01-Origins-StoneHenge.m4v",
                     "media": "01-Origins/01-01-Origins-StoneHenge.m4v",
-                    "youtube": "TorNiFp_hyY",
+                    "youtube_26": "TorNiFp_hyY",
+                    "href": "https://video.tsugi.org/embed/CA4E/01_Origins_01_01_Origins_StoneHenge",
+                    "target": "modal",
                     "kaltura_id": "1_fow2em5j"
                 },
                 {
@@ -146,21 +145,27 @@
                     "title": "Exploring Analog / Continuous Computing Devices - Part 2 (14:14)",
                     "reference": "CA4E-Lectures/01-Origins/01-02-Origins-SlideRule.m4v",
                     "media": "01-Origins/01-02-Origins-SlideRule.m4v",
-                    "youtube": "BruoDcgZzPQ"
+                    "youtube_26": "BruoDcgZzPQ",
+                    "href": "https://video.tsugi.org/embed/CA4E/01_Origins_01_02_Origins_SlideRule",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Exploring Physical Digital Devices - Part 3 (11:03)",
                     "reference": "CA4E-Lectures/01-Origins/01-03-Origins-Digital.m4v",
                     "media": "01-Origins/01-03-Origins-Digital.m4v",
-                    "youtube": "w5eWEZ4o6KM"
+                    "youtube_26": "w5eWEZ4o6KM",
+                    "href": "https://video.tsugi.org/embed/CA4E/01_Origins_01_03_Origins_Digital",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Exploring Hardware Iteration - Part 4 (10:58)",
                     "reference": "CA4E-Lectures/01-Origins/01-04-Origins-Iterations.m4v",
                     "media": "01-Origins/01-04-Origins-Iteration.m4v",
-                    "youtube": "Um4UyGvlc44"
+                    "youtube_26": "Um4UyGvlc44",
+                    "href": "https://video.tsugi.org/embed/CA4E/01_Origins_01_04_Origins_Iteration",
+                    "target": "modal"
                 },
                 {
                     "type": "header",
@@ -330,21 +335,27 @@
                     "title": "Solid State: Starting with Tubes - Part 1 (10:29)",
                     "reference": "CA4E-Lectures/02-SolidState/02-01-SolidState-Tubes.m4v",
                     "media": "02-SolidState/02-01-SolidState-Tubes.m4v",
-                    "youtube": "eRDh3t1QL5Y"
+                    "youtube_26": "eRDh3t1QL5Y",
+                    "href": "https://video.tsugi.org/embed/CA4E/02_SolidState_02_01_SolidState_Tubes",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Solid State: From Tubes to Transistors - Part 2 (10:23)",
                     "reference": "CA4E-Lectures/02-SolidState/02-02-SolidState-Transistors.m4v",
                     "media": "02-SolidState/02-02-SolidState-Transistor.m4v",
-                    "youtube": "V1BzdYrDakI"
+                    "youtube_26": "V1BzdYrDakI",
+                    "href": "https://video.tsugi.org/embed/CA4E/02_SolidState_02_02_SolidState_Transistor",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Solid State: From Transistors to Gates - Part 3 (17:28)",
                     "reference": "CA4E-Lectures/02-SolidState/02-03-SolidState-Gates.m4v",
                     "media": "02-SolidState/02-03-SolidState-Gates.m4v",
-                    "youtube": "-qNm_MewmzM"
+                    "youtube_26": "-qNm_MewmzM",
+                    "href": "https://video.tsugi.org/embed/CA4E/02_SolidState_02_03_SolidState_Gates",
+                    "target": "modal"
                 },
                 {
                     "type": "header",
@@ -354,7 +365,9 @@
                 {
                     "type": "video",
                     "title": "Building a CMOS Nor Gate From Transistors (7:28)",
-                    "youtube": "DBtucp_ukSE",
+                    "youtube_26": "DBtucp_ukSE",
+                    "href": "https://video.tsugi.org/embed/CA4E/02_SolidState_02_10_SolidState_CMOS_Nor",
+                    "target": "modal",
                     "fcp": "CA4E-Demos/02-Solid-State/02-10-SolidState-CMOS-Nor",
                     "media": "02-SolidState/02-10-SolidState-CMOS-Nor.m4v"
                 },
@@ -502,14 +515,18 @@
                     "title": "Solid State: From Transistors to Wafers - Part 4 (9:18)",
                     "reference": "CA4E-Lectures/03-VLSI/03-04-SolidState-Wafers.m4v",
                     "media": "03-VLSI/03-04-SolidState-Wafers.m4v",
-                    "youtube": "z4U3el4fgXo"
+                    "youtube_26": "z4U3el4fgXo",
+                    "href": "https://video.tsugi.org/embed/CA4E/03_VLSI_03_04_SolidState_Wafers",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Solid State: VLSI Design Layout - Part 5 (10:44)",
                     "reference": "CA4E-Lectures/03-VLSI/03-05-SolidState-VLSI.m4v",
                     "media": "03-VLSI/03-05-SolidState-VLSI.m4v",
-                    "youtube": "8pVwRnKecgc"
+                    "youtube_26": "8pVwRnKecgc",
+                    "href": "https://video.tsugi.org/embed/CA4E/03_VLSI_03_05_SolidState_VLSI",
+                    "target": "modal"
                 },
                 {
                     "type": "header",
@@ -519,14 +536,18 @@
                 {
                     "type": "video",
                     "title": "VLSI Not Gate Layout (8:29)",
-                    "youtube": "qdpnzRvoGtk",
+                    "youtube_26": "qdpnzRvoGtk",
+                    "href": "https://video.tsugi.org/embed/CA4E/03_VLSI_03_11_SolidState_VLSI_Not",
+                    "target": "modal",
                     "fcp": "CA4E-Demos/03-VLSI/03-11-SolidState-VLSI-Not",
                     "media": "03-VLSI/03-11-SolidState-VLSI-Not.m4v"
                 },
                 {
                     "type": "video",
                     "title": "VLSI NAND Gate Layout | Computer Architecture for Everybody (7:45)",
-                    "youtube": "wb3MH8Lr6oM",
+                    "youtube_26": "wb3MH8Lr6oM",
+                    "href": "https://video.tsugi.org/embed/CA4E/03_VLSI_03_12_SolidState_VLSI_Nand",
+                    "target": "modal",
                     "fcp": "CA4E-Demos/03-VLSI/03-12-SolidState-VLSI-Nand",
                     "media": "03-VLSI/03-12-SolidState-VLSI-Nand.m4v"
                 },
@@ -679,21 +700,27 @@
                     "title": "Digital Logic: Computer Architecture - Part 1 (7:23)",
                     "reference": "CA4E-Lectures/04-DigitalLogic/04-01-Digital-Arch.m4v",
                     "media": "04-DigitalLogic/04-01-Digital-Arch.m4v",
-                    "youtube": "nZlKs4_ic14"
+                    "youtube_26": "nZlKs4_ic14",
+                    "href": "https://video.tsugi.org/embed/CA4E/04_DigitalLogic_04_01_Digital_Arch",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Digital Logic: Adding Numbers with Gates - Part 2 (14:04)",
                     "reference": "CA4E-Lectures/04-DigitalLogic/04-02-Digital-Gates.m4v",
                     "media": "04-DigitalLogic/04-02-Digital-Gates.m4v",
-                    "youtube": "hkeYhDXvc2k"
+                    "youtube_26": "hkeYhDXvc2k",
+                    "href": "https://video.tsugi.org/embed/CA4E/04_DigitalLogic_04_02_Digital_Gates",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Digital Logic: Storing Data with Gates - Part 3 (11:07)",
                     "reference": "CA4E-Lectures/04-DigitalLogic/04-03-Digital-Latch.m4v",
                     "media": "04-DigitalLogic/04-03-Digital-Latch.m4v",
-                    "youtube": "a_EjfUA0Fpc"
+                    "youtube_26": "a_EjfUA0Fpc",
+                    "href": "https://video.tsugi.org/embed/CA4E/04_DigitalLogic_04_03_Digital_Latch",
+                    "target": "modal"
                 },
                 {
                     "type": "header",
@@ -703,21 +730,27 @@
                 {
                     "type": "video",
                     "title": "Gates Layout Tool Walkthrough (5:45)",
-                    "youtube": "t3zuq1fu_mA",
+                    "youtube_26": "t3zuq1fu_mA",
+                    "href": "https://video.tsugi.org/embed/CA4E/04_DigitalLogic_04_11_Digital_Gates_Tool",
+                    "target": "modal",
                     "fcp": "CA4E-Demos/04-DigitalLogic/04-11-Digital-Gates-Tool",
                     "media": "04-DigitalLogic/04-11-Digital-Gates-Tool.m4v"
                 },
                 {
                     "type": "video",
                     "title": "Autograded AND Gate Assignment Walkthrough (2:52)",
-                    "youtube": "Q_e187MplhI",
+                    "youtube_26": "Q_e187MplhI",
+                    "href": "https://video.tsugi.org/embed/CA4E/04_DigitalLogic_04_12_Digital_Gates_And",
+                    "target": "modal",
                     "fcp": "CA4E-Demos/04-DigitalLogic/04-12-Digital-Gates-And",
                     "media": "04-DigitalLogic/04-12-Digital-Gates-And.m4v"
                 },
                 {
                     "type": "video",
                     "title": "Half Adder Assignment Walkthrough (3:19)",
-                    "youtube": "1rFMW0ubwp8",
+                    "youtube_26": "1rFMW0ubwp8",
+                    "href": "https://video.tsugi.org/embed/CA4E/04_DigitalLogic_04_13_Digital_Gates_Half",
+                    "target": "modal",
                     "fcp": "CA4E-Demos/04-DigitalLogic/04-13-Digital-Gates-Half",
                     "media": "04-DigitalLogic/04-13-Digital-Gates-Half.m4v"
                 },
@@ -846,7 +879,9 @@
                     "title": "Welcome to Clocked Circuits (1:11)",
                     "reference": "CA4E-Lectures/05-Clock/05-00-Hi",
                     "media": "05-Clock/05-00-Hi.m4v",
-                    "youtube": "YOwm_Ux9zKQ"
+                    "youtube_26": "YOwm_Ux9zKQ",
+                    "href": "https://video.tsugi.org/embed/CA4E/05_Clock_05_00_Hi",
+                    "target": "modal"
                 },
                 {
                     "type": "header",
@@ -873,21 +908,27 @@
                     "title": "Digital Logic: Clocked Circuits and Clock Rates - Part 4 (7:34)",
                     "reference": "CA4E-Lectures/05-Clock/05-04-Digital-Clock.m4v",
                     "media": "05-Clock/05-04-Digital-Clock.m4v",
-                    "youtube": "7HeXWTR6kxc"
+                    "youtube_26": "7HeXWTR6kxc",
+                    "href": "https://video.tsugi.org/embed/CA4E/05_Clock_05_04_Digital_Clock",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Digital: Building a Two Instruction CPU with Gates - Part 5 (9:49)",
                     "reference": "CA4E-Lectures/05-Clock/05-05-Digital-CPU.m4v",
                     "media": "05-Clock/05-05-Digital-CPU.m4v",
-                    "youtube": "MmIEGsTQp-Q"
+                    "youtube_26": "MmIEGsTQp-Q",
+                    "href": "https://video.tsugi.org/embed/CA4E/05_Clock_05_05_Digital_CPU",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Digital: CPU Architecture - Storing Code in Memory - Part 6 (4:17)",
                     "reference": "CA4E-Lectures/05-Clock/05-06-Digital-Code.m4v",
                     "media": "05-Clock/05-06-Digital-Code.m4v",
-                    "youtube": "fM0-1Hc8vKM"
+                    "youtube_26": "fM0-1Hc8vKM",
+                    "href": "https://video.tsugi.org/embed/CA4E/05_Clock_05_06_Digital_Code",
+                    "target": "modal"
                 },
                 {
                     "type": "header",
@@ -897,14 +938,18 @@
                 {
                     "type": "video",
                     "title": "Building a Clocked Counter with Adders and Latches (9:26)",
-                    "youtube": "AkkL4aOWfSI",
+                    "youtube_26": "AkkL4aOWfSI",
+                    "href": "https://video.tsugi.org/embed/CA4E/05_Clock_05_14_Digital_Gates_Counter",
+                    "target": "modal",
                     "reference": "CA4E-Demos/05-Clock/05-14-Digital-Gates-Counter",
                     "media": "05-Clock/05-14-Digital-Gates-Counter.m4v"
                 },
                 {
                     "type": "video",
                     "title": "Building a Tiny CPU: A Two-Instruction Computer Walkthrough (5:34)",
-                    "youtube": "EnZtPJLPbho",
+                    "youtube_26": "EnZtPJLPbho",
+                    "href": "https://video.tsugi.org/embed/CA4E/05_Clock_05_15_Digital_Gates_Instruction",
+                    "target": "modal",
                     "reference": "CA4E-Demos/05-Clock/05-15-Digital-Gates-Instruction",
                     "media": "05-Clock/05-15-Digital-Gates-Instruction.m4v"
                 },
@@ -968,7 +1013,9 @@
                     "title": "Welcome to CPU Design (0:45)",
                     "reference": "CA4E-Lectures/06-CPU/06-00-Hi",
                     "media": "06-CPU/06-00-Hi.m4v",
-                    "youtube": "3yawCNgikLQ"
+                    "youtube_26": "3yawCNgikLQ",
+                    "href": "https://video.tsugi.org/embed/CA4E/06_CPU_06_00_Hi",
+                    "target": "modal"
                 },
                 {
                     "type": "header",
@@ -996,42 +1043,54 @@
                     "reference": "CA4E-Lectures/06-CPU/06-01-CPU-Intro.m4v",
                     "media": "06-CPU/06-01-CPU-Intro.m4v",
                     "old-youtube": "IF0ZopcXRl8",
-                    "youtube": "hVWUQfINmYk"
+                    "youtube_26": "hVWUQfINmYk",
+                    "href": "https://video.tsugi.org/embed/CA4E/06_CPU_06_01_CPU_Intro",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Understanding Hexadecimal (Base 16) — Why Computers Use It & How to Think in It - Part 2 (12:24)",
                     "reference": "CA4E-Lectures/06-CPU/06-02-CPU-Hex.m4v",
                     "media": "06-CPU/06-02-CPU-Hex.m4v",
-                    "youtube": "V_4Ord6x9H4"
+                    "youtube_26": "V_4Ord6x9H4",
+                    "href": "https://video.tsugi.org/embed/CA4E/06_CPU_06_02_CPU_Hex",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "What Is Programming? From Python to Machine Language & Into the CPU - Part 3 (11:10)",
                     "reference": "CA4E-Lectures/06-CPU/04-03-CPU-Coding.m4v",
                     "media": "06-CPU/06-03-CPU-Coding.m4v",
-                    "youtube": "dh6pI8Xjysc"
+                    "youtube_26": "dh6pI8Xjysc",
+                    "href": "https://video.tsugi.org/embed/CA4E/06_CPU_06_03_CPU_Coding",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Exploring the 6502 Architecture in the CDC6504 Emulator - Part 4 (9:48)",
                     "reference": "CA4E-Lectures/06-CPU/06-04-CPU-Arch.m4v",
                     "media": "06-CPU/06-04-CPU-Arch.m4v",
-                    "youtube": "L2fzgapBoOg"
+                    "youtube_26": "L2fzgapBoOg",
+                    "href": "https://video.tsugi.org/embed/CA4E/06_CPU_06_04_CPU_Arch",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Machine Language — Loops, Branching & Assembly vs. Machine Code - Part 5 (18:43)",
                     "reference": "CA4E-Lectures/06-CPU/06-05-CPU-Machine.m4v",
                     "media": "06-CPU/06-05-CPU-Machine.m4v",
-                    "youtube": "h92PhKl2elU"
+                    "youtube_26": "h92PhKl2elU",
+                    "href": "https://video.tsugi.org/embed/CA4E/06_CPU_06_05_CPU_Machine",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "CDC 6504 Assembly Language: Hello World, Math, and Upper Casing Strings - Part 6 (13:05)",
                     "reference": "CA4E-Lectures/06-CPU/06-06-CPU-Assembly.m4v",
                     "media": "06-CPU/06-06-CPU-Assembly.m4v",
-                    "youtube": "BGIr2P2bpUY"
+                    "youtube_26": "BGIr2P2bpUY",
+                    "href": "https://video.tsugi.org/embed/CA4E/06_CPU_06_06_CPU_Assembly",
+                    "target": "modal"
                 },
                 {
                     "type": "header",
@@ -1043,35 +1102,45 @@
                     "title": "Learning CPU Emulation with the CDC6504: Registers, Memory, and Instructions (5:55)",
                     "reference": "CA4E-Demos/06-CPU/06-11-CPU-6504-UI-Walkthrough",
                     "media": "06-CPU/06-11-CPU-6504-UI-Walkthrough.m4v",
-                    "youtube": "EXRg96qoX2Y"
+                    "youtube_26": "EXRg96qoX2Y",
+                    "href": "https://video.tsugi.org/embed/CA4E/06_CPU_06_11_CPU_6504_UI_Walkthrough",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Stepping Through a CPU Emulator: CDC6504 Instructions, Memory, and State (4:53)",
                     "reference": "CA4E-Demos/06-CPU/06-12-CPU-6504-Simple-Samples",
                     "media": "06-CPU/06-12-CPU-6504-Simple-Samples.m4v",
-                    "youtube": "UwOHhsQe4QU"
+                    "youtube_26": "UwOHhsQe4QU",
+                    "href": "https://video.tsugi.org/embed/CA4E/06_CPU_06_12_CPU_6504_Simple_Samples",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Loops in Machine Language: Branching in the CDC6504 Emulator (9:09)",
                     "reference": "CA4E-Demos/06-CPU/06-13-CPU-6504-For-Loop",
                     "media": "06-CPU/06-13-CPU-6504-For-Loop.m4v",
-                    "youtube": "-5CVRhmOFoU"
+                    "youtube_26": "-5CVRhmOFoU",
+                    "href": "https://video.tsugi.org/embed/CA4E/06_CPU_06_13_CPU_6504_For_Loop",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Understanding Conditional Branches in a CDC6504 (4:58)",
                     "reference": "CA4E-Demos/06-CPU/06-14-CPU-6504-If-Test",
                     "media": "06-CPU/06-14-CPU-6504-If-Test.m4v",
-                    "youtube": "WIBdo1Dh9cE"
+                    "youtube_26": "WIBdo1Dh9cE",
+                    "href": "https://video.tsugi.org/embed/CA4E/06_CPU_06_14_CPU_6504_If_Test",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "String Processing in Machine Language: CDC6504 Uppercase Example (12:05)",
                     "reference": "CA4E-Demos/06-CPU/06-15-CPU-6504-Upper",
                     "media": "06-CPU/06-15-CPU-6504-Upper.m4v",
-                    "youtube": "pccnXG8pooA"
+                    "youtube_26": "pccnXG8pooA",
+                    "href": "https://video.tsugi.org/embed/CA4E/06_CPU_06_15_CPU_6504_Upper",
+                    "target": "modal"
                 },
                 {
                     "type": "header",
@@ -1243,14 +1312,18 @@
                     "title": "From 6502 to Web Assembly: Modern Day Emulators - Part 7 (10:56)",
                     "reference": "CA4E-Lectures/07-Emulator/07-07-CPU-Emulators.m4v",
                     "media": "07-Emulator/07-07-CPU-Emulator.m4v",
-                    "youtube": "WwHwIBlmWWM"
+                    "youtube_26": "WwHwIBlmWWM",
+                    "href": "https://video.tsugi.org/embed/CA4E/07_Emulator_07_07_CPU_Emulator",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "From 6502 to ARM: The 50-Year Journey of CPU Evolution & Apple’s CPU Strategy- Part 8 (7:30)",
                     "reference": "CA4E-Lectures/07-Emulator/07-08-CPU-History.m4v",
                     "media": "07-Emulator/07-08-CPU-History.m4v",
-                    "youtube": "bsUKo48cMrA"
+                    "youtube_26": "bsUKo48cMrA",
+                    "href": "https://video.tsugi.org/embed/CA4E/07_Emulator_07_08_CPU_History",
+                    "target": "modal"
                 },
                 {
                     "type": "header",
@@ -1262,21 +1335,27 @@
                     "title": "Introducing WebAssembly (WASM): From Hello World Source Code to Execution (3:58)",
                     "reference": "CA4E-Demos/07-Emulator/07-11-WASM-Hello-JS",
                     "media": "07-Emulator/07-11-WASM-Hello-JS.m4v",
-                    "youtube": "Gr7uTE0CUfI"
+                    "youtube_26": "Gr7uTE0CUfI",
+                    "href": "https://video.tsugi.org/embed/CA4E/07_Emulator_07_11_WASM_Hello_JS",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Compiling C to WebAssembly (WASM) and Running It in the Browser (6:49)",
                     "reference": "CA4E-Demos/07-Emulator/07-12-WASM-Hello-C",
                     "media": "07-Emulator/07-12-WASM-Hello-C.m4v",
-                    "youtube": "_ce9ty_4TfM"
+                    "youtube_26": "_ce9ty_4TfM",
+                    "href": "https://video.tsugi.org/embed/CA4E/07_Emulator_07_12_WASM_Hello_C",
+                    "target": "modal"
                 },
                 {
                     "type": "video",
                     "title": "Loops and the Stack: A String-to-Uppercase Example in WASM (10:39)",
                     "reference": "CA4E-Demos/07-Emulator/07-13-WASM-Upper",
                     "media": "07-Emulator/07-13-WASM-Upper.m4v",
-                    "youtube": "vS4rty2_xys"
+                    "youtube_26": "vS4rty2_xys",
+                    "href": "https://video.tsugi.org/embed/CA4E/07_Emulator_07_13_WASM_Upper",
+                    "target": "modal"
                 },
                 {
                     "type": "header",
